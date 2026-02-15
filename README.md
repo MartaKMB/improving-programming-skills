@@ -15,8 +15,14 @@ You will find here:
 - ts exercises
 - Next.js exercises
 
-In this project directory is also code from workshops that I took part:
+Code practice from courses:
+- O:FE, OpanujFrontend from [Przeprogramowani](https://www.opanujfrontend.pl/)
+- TestyNaFrontendzie from Ola Kunysz
+- ZrozumiecReact from [Jak zacząć programować](https://jakzaczacprogramowac.pl/)
 
+In this project directory is also code from workshops that I took part:
 - girlsjs - workshop about cookies
+
+And some interesting tasks from the recruitment process.
 
 ![At grilsjs workshop](./readme-image.jpeg)
